@@ -1,4 +1,4 @@
-import { Button } from "@studio-cataplasma/ui";
+import { Button } from "cataplasma-ui-kit";
 
 export default function ButtonGallery() {
   return (

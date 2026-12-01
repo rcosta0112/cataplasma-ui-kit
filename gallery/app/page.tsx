@@ -24,9 +24,9 @@ const routes = [
 export default function Home() {
   return (
     <main className="gallery-section bg-surface">
-      <h1 className="text-heading-name text-primary">Studio Cataplasma — Component Gallery</h1>
+      <h1 className="text-heading-name text-primary">Cataplasma UI Kit — Component Gallery</h1>
       <p className="text-body text-primary">
-        Internal visual and accessibility testing surface for <code>@studio-cataplasma/ui</code>.
+        Internal visual and accessibility testing surface for <code>cataplasma-ui-kit</code>.
       </p>
       <ul className="flex flex-col gap-sm">
         {routes.map(([href, label]) => (

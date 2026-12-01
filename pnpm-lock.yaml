@@ -60,7 +60,7 @@ importers:
       '@phosphor-icons/react':
         specifier: ^2.1.10
         version: 2.1.10(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
-      '@studio-cataplasma/ui':
+      cataplasma-ui-kit:
         specifier: workspace:*
         version: link:..
       embla-carousel-react:

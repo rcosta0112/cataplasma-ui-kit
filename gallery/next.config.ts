@@ -1,7 +1,7 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  transpilePackages: ["@studio-cataplasma/ui"],
+  transpilePackages: ["cataplasma-ui-kit"],
 };
 
 export default nextConfig;

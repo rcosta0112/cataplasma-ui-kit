@@ -1,4 +1,4 @@
-import { NavGroup, NavLink } from "@studio-cataplasma/ui";
+import { NavGroup, NavLink } from "cataplasma-ui-kit";
 
 export default function NavGroupGallery() {
   return (

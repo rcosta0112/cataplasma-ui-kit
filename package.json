@@ -1,9 +1,9 @@
 {
-  "name": "@studio-cataplasma/ui",
+  "name": "cataplasma-ui-kit",
   "version": "0.1.0",
   "private": false,
   "type": "module",
-  "description": "Studio Cataplasma design-system components, extracted from cataplasma.net.",
+  "description": "Cataplasma UI Kit — Studio Cataplasma's design-system components, extracted from cataplasma.net.",
   "exports": {
     ".": "./src/index.ts",
     "./styles/tokens.css": "./src/styles/tokens.css",

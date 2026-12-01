@@ -2,7 +2,7 @@ import avatar from "../assets/avatar.png";
 import posterHero from "../assets/poster-hero.png";
 import posterPortrait from "../assets/poster-portrait.png";
 import posterTile from "../assets/poster-tile.png";
-import type { ContactLinkData, MediaItem, Project } from "@studio-cataplasma/ui";
+import type { ContactLinkData, MediaItem, Project } from "cataplasma-ui-kit";
 
 export { avatar, posterHero, posterPortrait, posterTile };
 

@@ -1,4 +1,4 @@
-import { Container, Grid, Section, Stack } from "@studio-cataplasma/ui";
+import { Container, Grid, Section, Stack } from "cataplasma-ui-kit";
 
 export default function LayoutPrimitivesGallery() {
   return (

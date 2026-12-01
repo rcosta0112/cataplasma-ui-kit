@@ -1,4 +1,4 @@
-import { Link } from "@studio-cataplasma/ui";
+import { Link } from "cataplasma-ui-kit";
 
 export default function LinkGallery() {
   return (

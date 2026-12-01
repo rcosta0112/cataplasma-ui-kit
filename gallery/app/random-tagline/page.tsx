@@ -1,4 +1,4 @@
-import { RandomTagline } from "@studio-cataplasma/ui";
+import { RandomTagline } from "cataplasma-ui-kit";
 import { taglines } from "../../lib/placeholders";
 
 export default function RandomTaglineGallery() {

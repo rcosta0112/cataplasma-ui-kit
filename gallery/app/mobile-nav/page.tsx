@@ -1,4 +1,4 @@
-import { MobileNav } from "@studio-cataplasma/ui";
+import { MobileNav } from "cataplasma-ui-kit";
 import { avatar, contactLinks, profile, workItems } from "../../lib/placeholders";
 
 export default function MobileNavGallery() {

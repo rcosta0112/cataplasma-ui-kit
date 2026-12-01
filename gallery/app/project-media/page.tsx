@@ -1,4 +1,4 @@
-import { LightboxProvider, ProjectMedia, ProjectVideo } from "@studio-cataplasma/ui";
+import { LightboxProvider, ProjectMedia, ProjectVideo } from "cataplasma-ui-kit";
 import {
   columnMediaItems,
   galleryMediaItems,

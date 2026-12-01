@@ -1,4 +1,4 @@
-import { LightboxProvider, LightboxTrigger, ProjectImage } from "@studio-cataplasma/ui";
+import { LightboxProvider, LightboxTrigger, ProjectImage } from "cataplasma-ui-kit";
 import { heroMediaItems } from "../../lib/placeholders";
 
 export default function LightboxGallery() {

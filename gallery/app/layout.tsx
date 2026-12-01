@@ -17,8 +17,8 @@ const poppinsItalic = Poppins({
 });
 
 export const metadata: Metadata = {
-  title: "Studio Cataplasma — Component Gallery",
-  description: "Visual and accessibility testing gallery for @studio-cataplasma/ui.",
+  title: "Cataplasma UI Kit — Component Gallery",
+  description: "Visual and accessibility testing gallery for cataplasma-ui-kit.",
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {

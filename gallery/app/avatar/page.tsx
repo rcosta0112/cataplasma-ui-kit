@@ -1,4 +1,4 @@
-import { Avatar } from "@studio-cataplasma/ui";
+import { Avatar } from "cataplasma-ui-kit";
 import { avatar } from "../../lib/placeholders";
 
 export default function AvatarGallery() {

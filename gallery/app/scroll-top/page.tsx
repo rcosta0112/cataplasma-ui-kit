@@ -1,4 +1,4 @@
-import { ScrollTop } from "@studio-cataplasma/ui";
+import { ScrollTop } from "cataplasma-ui-kit";
 
 export default function ScrollTopGallery() {
   return (

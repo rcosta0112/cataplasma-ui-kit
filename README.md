@@ -1,4 +1,4 @@
-# @studio-cataplasma/ui
+# Cataplasma UI Kit
 
 Studio Cataplasma's design-system component library, extracted from
 [cataplasma.net](https://cataplasma.net)'s `styles/tokens.css` and `components/ui/`. This repo is
@@ -15,12 +15,12 @@ ref:
 ```json
 {
   "dependencies": {
-    "@studio-cataplasma/ui": "git+https://github.com/<you>/studio-cataplasma-ui.git#v0.1.0"
+    "cataplasma-ui-kit": "git+https://github.com/<you>/cataplasma-ui-kit.git#v0.1.0"
   }
 }
 ```
 
-(During early local development, a `"file:../studio-cataplasma-ui"` or `pnpm link` works the same
+(During early local development, a `"file:../cataplasma-ui-kit"` or `pnpm link` works the same
 way without needing a remote yet.)
 
 The package ships **TypeScript source, no build step** — `exports` in `package.json` points
@@ -28,7 +28,7 @@ straight at `src/*`. A consuming Next.js app must transpile it:
 
 ```ts
 // next.config.ts
-const nextConfig = { transpilePackages: ["@studio-cataplasma/ui"] };
+const nextConfig = { transpilePackages: ["cataplasma-ui-kit"] };
 ```
 
 This avoids maintaining a bundler/build pipeline for a library with exactly one consumer type
@@ -58,7 +58,7 @@ already adds `@source ".."` to cover this when a consumer imports it directly. A
 its own CSS entry instead must add the same rule itself, pointing at this package's `src`:
 
 ```css
-@source "../node_modules/@studio-cataplasma/ui/src";
+@source "../node_modules/cataplasma-ui-kit/src";
 ```
 
 ## Components

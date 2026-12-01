@@ -1,4 +1,4 @@
-import { Profile } from "@studio-cataplasma/ui";
+import { Profile } from "cataplasma-ui-kit";
 import { profile, taglines } from "../../lib/placeholders";
 
 export default function ProfileGallery() {

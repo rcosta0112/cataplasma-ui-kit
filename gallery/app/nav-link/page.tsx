@@ -1,4 +1,4 @@
-import { ContactLink, NavLink } from "@studio-cataplasma/ui";
+import { ContactLink, NavLink } from "cataplasma-ui-kit";
 
 export default function NavLinkGallery() {
   return (

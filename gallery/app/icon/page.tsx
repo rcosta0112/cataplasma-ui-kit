@@ -1,4 +1,4 @@
-import { Icon, iconNames } from "@studio-cataplasma/ui";
+import { Icon, iconNames } from "cataplasma-ui-kit";
 
 export default function IconGallery() {
   return (

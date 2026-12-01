@@ -1,4 +1,4 @@
-import { MetaBlock, MetaItem } from "@studio-cataplasma/ui";
+import { MetaBlock, MetaItem } from "cataplasma-ui-kit";
 
 export default function MetaItemGallery() {
   return (

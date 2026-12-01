@@ -1,4 +1,4 @@
-import { Nav } from "@studio-cataplasma/ui";
+import { Nav } from "cataplasma-ui-kit";
 import { contactLinks, profile, taglines, workItems } from "../../lib/placeholders";
 
 export default function NavGallery() {

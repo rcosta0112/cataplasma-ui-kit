@@ -1,4 +1,4 @@
-import { LightboxProvider, ProjectCard } from "@studio-cataplasma/ui";
+import { LightboxProvider, ProjectCard } from "cataplasma-ui-kit";
 import { sampleProject } from "../../lib/placeholders";
 
 export default function ProjectCardGallery() {
