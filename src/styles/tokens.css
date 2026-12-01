@@ -1,0 +1,135 @@
+/*
+ * Design tokens — Studio Cataplasma
+ *
+ * Source of truth: Figma variables in "Studio Cataplasma – Portfolio"
+ * (collections Primitives, Color, Layout). Every variable name below is the
+ * Figma variable's WEB code syntax, so Dev Mode and code use the same names.
+ * Keep this file in sync when a variable changes in Figma. Mirrored from
+ * cataplasma.net's styles/tokens.css — same tokens, same values.
+ *
+ * Each name is declared exactly once:
+ *   :root          primitives + semantic colors whose names are not Tailwind theme names
+ *   @theme static  tokens whose Figma names are already Tailwind theme names
+ *                  (spacing, radius, some colors) — Tailwind emits them on :root
+ *   @theme inline  short aliases that generate utilities (bg-canvas, text-link…)
+ */
+
+:root {
+  /* Primitives — do not use directly in components */
+  --coral: #f2727f;
+  --coral-hover: #e15a68;
+  --coral-dark: #c9404f; /* text and borders on light surfaces: 4.85:1 on white */
+  --black: #181b20;
+  --gray-dark: #21242b;
+  --gray-700: #333333;
+  --gray-500: #8e8e8e;
+  --gray-100: #eeeeee;
+  --white: #ffffff;
+
+  /* Color — semantic */
+  --color-bg-canvas: var(--black);
+  --color-bg-nav: var(--gray-dark);
+  --color-bg-surface: var(--white);
+  --color-bg-overlay: var(--gray-dark);
+  --color-text-primary: var(--gray-700);
+  --color-text-inverse: var(--white);
+  --color-text-link: var(--coral-dark);
+  --color-text-link-inverse: var(--coral);
+  --color-text-disabled: var(--gray-500);
+  --color-accent-default: var(--coral);
+  --color-border-accent: var(--coral-dark);
+  --color-border-accent-hover: var(--coral-hover);
+  --color-border-subtle: var(--gray-100);
+  --color-border-ink: var(--black);
+  --color-border-disabled: var(--gray-500);
+
+  /* Layout — strokes (no Tailwind namespace) */
+  --stroke-hairline: 1px;
+  --stroke-underline: 3px;
+}
+
+@theme static {
+  /* Remove Tailwind's default palette: only brand colors exist */
+  --color-*: initial;
+
+  --color-accent-hover: var(--coral-hover);
+  --color-icon-accent: var(--coral-hover);
+  --color-icon-inverse: var(--white);
+
+  --spacing-nav-item: 5px;
+  --spacing-xs: 8px;
+  --spacing-paragraph: 10px;
+  --spacing-sm: 12px;
+  --spacing-md: 16px;
+  --spacing-lg: 20px;
+  --spacing-xl: 24px;
+  --spacing-2xl: 40px;
+  --spacing-3xl: 60px;
+  --spacing-4xl: 120px;
+
+  --radius-none: 0px;
+  --radius-sm: 4px;
+  --radius-full: 80px;
+}
+
+/*
+ * Utilities:
+ *   bg-canvas bg-nav bg-surface bg-overlay bg-accent bg-accent-hover
+ *   text-primary text-inverse text-link text-link-inverse text-disabled
+ *   border-accent border-accent-hover border-subtle border-ink border-disabled
+ *   p-xs … p-4xl  gap-nav-item  gap-paragraph  rounded-sm  rounded-full
+ *
+ * Caveat: the named spacing tokens also back Tailwind's sizing utilities, so
+ * max-w-md / w-xs etc. resolve to the spacing values (16px, 8px…). Use numeric
+ * sizes for widths instead (max-w-80 = 320px, max-w-112 = 448px).
+ *   text-heading-project text-heading-name text-heading-nav text-body
+ *   text-body-strong text-label text-caption
+ */
+@theme inline {
+  --color-canvas: var(--color-bg-canvas);
+  --color-nav: var(--color-bg-nav);
+  --color-surface: var(--color-bg-surface);
+  --color-overlay: var(--color-bg-overlay);
+  --color-primary: var(--color-text-primary);
+  --color-inverse: var(--color-text-inverse);
+  --color-link: var(--color-text-link);
+  --color-link-inverse: var(--color-text-link-inverse);
+  --color-disabled: var(--color-text-disabled);
+  --color-accent: var(--color-accent-default);
+  --color-subtle: var(--color-border-subtle);
+  --color-ink: var(--color-border-ink);
+
+  --font-sans: var(--font-poppins), sans-serif;
+  --font-tagline: var(--font-poppins-italic), sans-serif;
+
+  /* Text styles (Figma: Heading/*, Body/*, Label/Button, Caption/*) */
+  --text-heading-project: 32px;
+  --text-heading-project--line-height: 1.2;
+  --text-heading-project--font-weight: 600;
+  --text-heading-name: 24px;
+  --text-heading-name--line-height: 1.5;
+  --text-heading-name--font-weight: 500;
+  --text-heading-nav: 21px;
+  --text-heading-nav--line-height: 48px;
+  --text-heading-nav--font-weight: 500;
+  --text-heading-bar: 16px;
+  --text-heading-bar--line-height: 1.25;
+  --text-heading-bar--font-weight: 500;
+  --text-body: 14px;
+  --text-body--line-height: 1.5;
+  --text-body--font-weight: 300;
+  --text-body-strong: 14px;
+  --text-body-strong--line-height: 1.5;
+  --text-body-strong--font-weight: 400;
+  --text-label: 14px;
+  --text-label--line-height: 1;
+  --text-label--font-weight: 300;
+  --text-caption: 12px;
+  --text-caption--line-height: 1.5;
+  --text-caption--font-weight: 300;
+
+  /* Breakpoints (from the site's CSS) */
+  --breakpoint-sm: 480px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1280px;
+}

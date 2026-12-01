@@ -1,0 +1,10 @@
+node_modules
+.next
+dist
+out
+build
+*.tsbuildinfo
+.DS_Store
+playwright-report
+test-results
+gallery/.next
