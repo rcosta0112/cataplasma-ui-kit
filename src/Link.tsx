@@ -1,4 +1,5 @@
 import type { ComponentProps, ReactNode } from "react";
+import NextLink from "next/link";
 import { cx, isExternal } from "./lib/cx";
 
 type LinkProps = Omit<ComponentProps<"a">, "href" | "children"> & {
@@ -24,23 +25,29 @@ type LinkProps = Omit<ComponentProps<"a">, "href" | "children"> & {
  * inverse, external`). No separate component existed in the source — body links were plain `<a>`
  * tags with `className="underline underline-offset-2"` repeated at each call site (content/projects.tsx).
  * This centralizes that pattern. Kept deliberately minimal: no visual behavior beyond what's
- * attested in app/globals.css, content/projects.tsx, and design-system.md.
+ * attested in app/globals.css, content/projects.tsx, and design-system.md. Internal hrefs render
+ * via next/link for client-side navigation; external/mailto hrefs (per `isExternal`) stay plain
+ * `<a target="_blank">` — next/link isn't meant for those.
  */
 export function Link({ href, children, tone = "accent", className, ...props }: LinkProps) {
   const external = isExternal(href);
+  const classes = cx(
+    "underline underline-offset-2",
+    tone === "inverse" && "text-link-inverse",
+    className,
+  );
+
+  if (external) {
+    return (
+      <a href={href} target="_blank" rel="noopener noreferrer" className={classes} {...props}>
+        {children}
+      </a>
+    );
+  }
+
   return (
-    <a
-      href={href}
-      target={external ? "_blank" : undefined}
-      rel={external ? "noopener noreferrer" : undefined}
-      className={cx(
-        "underline underline-offset-2",
-        tone === "inverse" && "text-link-inverse",
-        className,
-      )}
-      {...props}
-    >
+    <NextLink href={href} className={classes} {...props}>
       {children}
-    </a>
+    </NextLink>
   );
 }
